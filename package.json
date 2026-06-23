@@ -1,0 +1,36 @@
+{
+  "name": "claude-notify-ding",
+  "version": "0.0.1",
+  "description": "Claude Code 触发 hook 时推送钉钉文本提醒",
+  "type": "module",
+  "bin": {
+    "claude-notify": "bin/claude-notify.js"
+  },
+  "files": [
+    "bin",
+    "dist",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest run --passWithNoTests",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit",
+    "clean": "node -e \"require('fs').rmSync('dist',{recursive:true,force:true})\""
+  },
+  "dependencies": {
+    "commander": "^12.1.0",
+    "fs-extra": "^11.2.0",
+    "prompts": "^2.4.2"
+  },
+  "devDependencies": {
+    "@types/fs-extra": "^11.0.4",
+    "@types/node": "^20.14.0",
+    "@types/prompts": "^2.4.9",
+    "typescript": "^5.5.0",
+    "vitest": "^4.1.9"
+  }
+}
